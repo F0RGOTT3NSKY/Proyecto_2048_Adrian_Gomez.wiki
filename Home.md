@@ -51,3 +51,4 @@ Esta Función realiza una conversión de un numero decimal a un número binario.
 
 -	No se pudo implementar la función con el limite de tiempo ya que hacía que el programa se pegara y ni siquiera funcionara, así que fue eliminada.
 -	No se pudo implementar interfaz gráfica al juego.
+-       A la hora de escoger el modo numerico si se pone un valor distinto a 1,2,3,4 el juego tendra un error y no se podra hacer las conversiones y se mostrara en pantalla la tabla con "None" en cada posicion de la matriz
