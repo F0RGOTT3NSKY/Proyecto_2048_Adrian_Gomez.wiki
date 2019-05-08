@@ -48,4 +48,6 @@ Esta función realiza una conversión de un numero decimal a un número octal.
 Esta Función realiza una conversión de un numero decimal a un número binario.
 
 **Problemas encontrados en forma de Bugs:**
+
 -	No se pudo implementar la función con el limite de tiempo ya que hacía que el programa se pegara y ni siquiera funcionara, así que fue eliminada.
+-	No se pudo implementar interfaz gráfica al juego.
