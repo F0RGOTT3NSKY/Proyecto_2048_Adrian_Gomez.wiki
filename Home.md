@@ -18,9 +18,7 @@ Esta función es la encargada de generar números en la matriz después de un mo
 -	**Función ResMatriz ():**
 Esta función es la encargada de actualizar el Leaderboard y además de imprimir en pantalla la información actual del juego, los datos que se muestran son:
 Leaderboard: se muestran los dos mejores usuarios que han jugado hasta el momento.
-
 Información actual del usuario: se muestra el nombre del usuario actual, su score y el score mas alto de todos los usuarios.
-
 Matriz: se muestra una tabla que representa a la matriz 4x4 del juego con los números actualizados.
 
 -	**Función Arriba ():**
